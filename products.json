@@ -1,0 +1,359 @@
+[
+  {
+    "id": "prod-01",
+    "category": "couscous",
+    "price": 50,
+    "name": {
+      "ar": "كسكس بندق",
+      "fr": "Couscous Bandak",
+      "en": "Bandak Couscous"
+    },
+    "desc": {
+      "ar": "كسكس بندق بلدي مفتول يدوياً، غني بالألياف ومذاق تقليدي أصيل.",
+      "fr": "Couscous Bandak artisanal roulé à la main, riche en fibres.",
+      "en": "Hand-rolled artisanal Bandak couscous, rich in fiber and authentic flavor."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-01.jpg"
+  },
+  {
+    "id": "prod-02",
+    "category": "couscous",
+    "price": 25,
+    "name": {
+      "ar": "كسكس حمراء",
+      "fr": "Couscous Hamra",
+      "en": "Red Wheat Couscous"
+    },
+    "desc": {
+      "ar": "كسكس القمح الكامل بالنخالة (الحمراء)، صحي ومغذي وسهل الهضم.",
+      "fr": "Couscous de blé complet au son (Hamra), sain et digeste.",
+      "en": "Whole red wheat bran couscous (Hamra), nutritious and easy to digest."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-02.jpg"
+  },
+  {
+    "id": "prod-03",
+    "category": "couscous",
+    "price": 20,
+    "name": {
+      "ar": "كسكس سميدة القمح",
+      "fr": "Couscous Smida Al9amh",
+      "en": "Wheat Semolina Couscous"
+    },
+    "desc": {
+      "ar": "كسكس سميدة القمح الصلب الممتاز بحبات ذهبية متجانسة.",
+      "fr": "Couscous de semoule de blé dur de première qualité.",
+      "en": "Premium durum wheat semolina couscous with uniform golden grains."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-03.png"
+  },
+  {
+    "id": "prod-04",
+    "category": "dchicha",
+    "price": 25,
+    "name": {
+      "ar": "دشيشة شعير بلدية",
+      "fr": "Dchicha Ch3ir Baldiya",
+      "en": "Local Barley Dchicha"
+    },
+    "desc": {
+      "ar": "دشيشة الشعير البلدي المجروش لتحضير الحساء المغربي التقليدي.",
+      "fr": "Orge locale concassée, idéale pour la soupe marocaine traditionnelle.",
+      "en": "Crushed local barley groats, ideal for traditional Moroccan soup."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-04.png"
+  },
+  {
+    "id": "prod-05",
+    "category": "dchicha",
+    "price": 20,
+    "name": {
+      "ar": "دشيشة ذرة",
+      "fr": "Dchicha Maïs",
+      "en": "Corn Dchicha"
+    },
+    "desc": {
+      "ar": "دشيشة الذرة البلدية الطبيعية، خفيفة ومناسبة لجميع الوجبات.",
+      "fr": "Maïs naturel concassé, léger et nourrissant au quotidien.",
+      "en": "Natural crushed corn groats, light and nourishing for daily meals."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-05.jpg"
+  },
+  {
+    "id": "prod-06",
+    "category": "dchicha",
+    "price": 60,
+    "name": {
+      "ar": "دشيشة إيلان",
+      "fr": "Dchicha Illan",
+      "en": "Illan Dchicha"
+    },
+    "desc": {
+      "ar": "دشيشة حبوب إيلان (الدخن) الغنية بالكالسيوم والمعادن الطبيعية.",
+      "fr": "Semoule de millet (Illan) riche en calcium et minéraux essentiels.",
+      "en": "Millet groats (Illan) naturally rich in calcium and minerals."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-06.jpg"
+  },
+  {
+    "id": "prod-07",
+    "category": "dchicha",
+    "price": 20,
+    "name": {
+      "ar": "المفلق ديال القمح",
+      "fr": "Lamfala9 Dyal 9amh",
+      "en": "Cracked Wheat (Lamfala9)"
+    },
+    "desc": {
+      "ar": "قمح بلدي مفلق بالطريقة التقليدية مع الحفاظ على كامل قيمته الغذائية.",
+      "fr": "Blé local concassé traditionnellement, préservant tous ses nutriments.",
+      "en": "Traditionally cracked local wheat preserving all its nutritional benefits."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-07.jpg"
+  },
+  {
+    "id": "prod-08",
+    "category": "farine",
+    "price": 20,
+    "name": {
+      "ar": "دقيق الذرة",
+      "fr": "Farine de Maïs",
+      "en": "Corn Flour"
+    },
+    "desc": {
+      "ar": "دقيق الذرة الصفراء المطحون بعناية للخبز والحلويات التقليدية.",
+      "fr": "Farine de maïs jaune finement moulue pour pains et pâtisseries.",
+      "en": "Finely milled yellow corn flour for traditional bread and baking."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-08.png"
+  },
+  {
+    "id": "prod-09",
+    "category": "farine",
+    "price": 50,
+    "name": {
+      "ar": "دقيق إيلان بلدي",
+      "fr": "Farine d'Illan Baldi",
+      "en": "Local Illan Flour"
+    },
+    "desc": {
+      "ar": "دقيق إيلان البلدي الصافي 100%، مقوي طبيعي للعظام والصحة.",
+      "fr": "Farine de millet local (Illan) 100% pure et naturelle.",
+      "en": "100% pure local millet flour (Illan), great for bone health."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-09.jpg"
+  },
+  {
+    "id": "prod-10",
+    "category": "farine",
+    "price": 8,
+    "name": {
+      "ar": "دقيق فرينة",
+      "fr": "Farine",
+      "en": "Soft Wheat Flour"
+    },
+    "desc": {
+      "ar": "دقيق فرينة بلدية ناعمة للعجين والخبز اليومي الطري.",
+      "fr": "Farine de blé tendre locale pour un pain quotidien moelleux.",
+      "en": "Soft local wheat flour for fluffy everyday bread."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-10.jpg"
+  },
+  {
+    "id": "prod-11",
+    "category": "farine",
+    "price": 8,
+    "name": {
+      "ar": "دقيق قمح قليل",
+      "fr": "Farine de Blé Kalil",
+      "en": "Kalil Wheat Flour"
+    },
+    "desc": {
+      "ar": "دقيق قمح بلدي تقليدي بجودة عالية وثمن في المتناول.",
+      "fr": "Farine de blé traditionnel de haute qualité.",
+      "en": "Traditional local wheat flour with authentic quality."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-11.jpg"
+  },
+  {
+    "id": "prod-12",
+    "category": "farine",
+    "price": 15,
+    "name": {
+      "ar": "دقيق الشعير",
+      "fr": "Farine d'Orge",
+      "en": "Barley Flour"
+    },
+    "desc": {
+      "ar": "دقيق الشعير البلدي الكامل لتحضير خبز الشعير الصحي.",
+      "fr": "Farine d'orge complète pour un pain traditionnel riche en fibres.",
+      "en": "Whole barley flour for healthy, fiber-rich traditional bread."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-12.jpg"
+  },
+  {
+    "id": "prod-13",
+    "category": "farine",
+    "price": 30,
+    "name": {
+      "ar": "دقيق محمر قمح",
+      "fr": "Farine de Blé Grillé",
+      "en": "Roasted Wheat Flour"
+    },
+    "desc": {
+      "ar": "دقيق القمح المحمص بعناية لتحضير السفوف والزميتة المغربية.",
+      "fr": "Farine de blé grillé avec soin pour Sellou et Zamita.",
+      "en": "Carefully roasted wheat flour for authentic Moroccan Sellou."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-13.jpg"
+  },
+  {
+    "id": "prod-14",
+    "category": "farine",
+    "price": 50,
+    "name": {
+      "ar": "دقيق زميتة شعير",
+      "fr": "Farine Zmita d'Orge",
+      "en": "Zmita Barley Flour"
+    },
+    "desc": {
+      "ar": "دقيق زميتة الشعير المحمص، وصفة مغربية مغذية وغنية بالطاقة.",
+      "fr": "Farine Zalita d'orge grillée, recette traditionnelle nourrissante.",
+      "en": "Roasted Zalita barley flour, a nourishing traditional recipe."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-14.jpg"
+  },
+  {
+    "id": "prod-15",
+    "category": "farine",
+    "price": 30,
+    "name": {
+      "ar": "دقيق سميدة قمح",
+      "fr": "Farine de Semoule de Blé",
+      "en": "Wheat Semolina Flour"
+    },
+    "desc": {
+      "ar": "دقيق سميدة القمح الممتاز لتحضير المسمن، البغرير، والحرشة.",
+      "fr": "Farine de semoule de blé fine pour Msemen, Baghrir et Harcha.",
+      "en": "Fine wheat semolina flour for Msemen, Baghrir, and Harcha."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-15.jpg"
+  },
+  {
+    "id": "prod-16",
+    "category": "farine",
+    "price": 40,
+    "name": {
+      "ar": "دقيق حمص محمر",
+      "fr": "Farine de Pois Chiches Grillés",
+      "en": "Roasted Chickpea Flour"
+    },
+    "desc": {
+      "ar": "دقيق الحمص المحمر والمطحون، مصدر طبيعي غني بالبروتين.",
+      "fr": "Farine de pois chiches grillés, riche en protéines végétales.",
+      "en": "Roasted chickpea flour, naturally rich in plant protein."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-16.jpg"
+  },
+  {
+    "id": "prod-17",
+    "category": "farine",
+    "price": 60,
+    "name": {
+      "ar": "دقيق صوجا حمراء",
+      "fr": "Farine de Soja Rouge",
+      "en": "Red Soy Flour"
+    },
+    "desc": {
+      "ar": "دقيق الصوجا الحمراء المحمصة والمطحونة بقيمة غذائية عالية.",
+      "fr": "Farine de soja rouge à haute valeur nutritionnelle.",
+      "en": "High-nutrition roasted red soy flour milled to perfection."
+    },
+    "unit": {
+      "ar": "1 كغ",
+      "fr": "1 kg",
+      "en": "1 kg"
+    },
+    "image": "assets/prod-17.jpg"
+  }
+]
